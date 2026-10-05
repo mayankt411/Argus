@@ -2,3 +2,4 @@
 
 - `2026-10-05`: docs: clarify dual-stream U-Net frequency cutoff D0=0.20
 - `2026-10-05`: test: verify BraTS 2020 label remapping (4 -> 3)
+- `2026-10-06`: refactor: tidy low-field MRI degradation simulation notes
