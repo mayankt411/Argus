@@ -9,3 +9,4 @@
 - `2026-10-06`: docs: add notes on radial PSD spectral SNR analysis
 - `2026-10-07`: refactor: standardize early-fusion 8-channel baseline config
 - `2026-10-08`: test: check patient manifest CSV path resolution
+- `2026-10-08`: docs: document regionprops3 volumetric biomarker pipeline
