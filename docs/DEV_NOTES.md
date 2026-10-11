@@ -20,3 +20,4 @@
 - `2026-10-10`: refactor: standardize early-fusion 8-channel baseline config
 - `2026-10-11`: test: check patient manifest CSV path resolution
 - `2026-10-11`: docs: document regionprops3 volumetric biomarker pipeline
+- `2026-10-11`: docs: clarify dual-stream U-Net frequency cutoff D0=0.20
