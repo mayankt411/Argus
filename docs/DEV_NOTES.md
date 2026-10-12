@@ -27,3 +27,4 @@
 - `2026-10-12`: chore: verify MATLAB-Python parity for decompose_slice
 - `2026-10-12`: test: validate Dice and HD95 metric edge cases
 - `2026-10-13`: docs: add notes on radial PSD spectral SNR analysis
+- `2026-10-13`: refactor: standardize early-fusion 8-channel baseline config
