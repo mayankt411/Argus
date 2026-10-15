@@ -33,3 +33,4 @@
 - `2026-10-13`: docs: clarify dual-stream U-Net frequency cutoff D0=0.20
 - `2026-10-14`: test: verify BraTS 2020 label remapping (4 -> 3)
 - `2026-10-14`: refactor: tidy low-field MRI degradation simulation notes
+- `2026-10-15`: docs: document 70/10/20 stratified split seed=42
