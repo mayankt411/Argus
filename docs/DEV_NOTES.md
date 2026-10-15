@@ -36,3 +36,4 @@
 - `2026-10-15`: docs: document 70/10/20 stratified split seed=42
 - `2026-10-15`: chore: verify MATLAB-Python parity for decompose_slice
 - `2026-10-15`: test: validate Dice and HD95 metric edge cases
+- `2026-10-16`: docs: add notes on radial PSD spectral SNR analysis
