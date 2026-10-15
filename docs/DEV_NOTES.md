@@ -38,3 +38,4 @@
 - `2026-10-15`: test: validate Dice and HD95 metric edge cases
 - `2026-10-16`: docs: add notes on radial PSD spectral SNR analysis
 - `2026-10-16`: refactor: standardize early-fusion 8-channel baseline config
+- `2026-10-16`: test: check patient manifest CSV path resolution
