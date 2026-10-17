@@ -41,3 +41,4 @@
 - `2026-10-16`: test: check patient manifest CSV path resolution
 - `2026-10-16`: docs: document regionprops3 volumetric biomarker pipeline
 - `2026-10-17`: docs: clarify dual-stream U-Net frequency cutoff D0=0.20
+- `2026-10-17`: test: verify BraTS 2020 label remapping (4 -> 3)
