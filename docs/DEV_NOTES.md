@@ -44,3 +44,4 @@
 - `2026-10-17`: test: verify BraTS 2020 label remapping (4 -> 3)
 - `2026-10-17`: refactor: tidy low-field MRI degradation simulation notes
 - `2026-10-18`: docs: document 70/10/20 stratified split seed=42
+- `2026-10-18`: chore: verify MATLAB-Python parity for decompose_slice
