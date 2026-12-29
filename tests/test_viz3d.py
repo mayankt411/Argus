@@ -9,8 +9,8 @@ DATA_ROOT = meshes.DATA_ROOT
 
 needs_data = pytest.mark.skipif(not DATA_ROOT.is_dir(), reason="BraTS data root not mounted")
 
-# Joshua's values for BraTS20_Training_002 (whole tumour), tolerance 0.1 mm.
-JOSHUA_002 = {"self_signed": -0.03, "self_abs": 0.20, "dilate_2mm": +2.04, "erode_2mm": -2.05}
+# MATLAB reference values for BraTS20_Training_002 (whole tumour), tolerance 0.1 mm.
+MATLAB_002 = {"self_signed": -0.03, "self_abs": 0.20, "dilate_2mm": +2.04, "erode_2mm": -2.05}
 TOL_MM = 0.1
 
 
@@ -82,13 +82,13 @@ def test_signed_distance_needs_both_sides():
 # ---- real data -------------------------------------------------------------------------------
 
 @needs_data
-def test_matches_joshua_002():
+def test_matches_matlab_002():
     seg, sp, _ = meshes.load_seg(DATA_ROOT, "002")
     assert tuple(sp) == (1.0, 1.0, 1.0) and seg.shape == (240, 240, 155)
     rep = surface_error.perturbation_report(meshes.region_mask(seg, "WT"), sp, 2.0)
     got = {"self_signed": rep["self"]["mean_signed"], "self_abs": rep["self"]["mean_abs"],
            "dilate_2mm": rep["dilate_2mm"]["mean_signed"], "erode_2mm": rep["erode_2mm"]["mean_signed"]}
-    for k, want in JOSHUA_002.items():
+    for k, want in MATLAB_002.items():
         assert abs(got[k] - want) <= TOL_MM, f"{k}: got {got[k]:+.3f}, want {want:+.2f}"
 
 

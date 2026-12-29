@@ -1,8 +1,9 @@
 # Argus: brain tumour segmentation under simulated low-field MRI
 
 **Does splitting MRI into low- and high-spatial-frequency bands make tumour segmentation robust to low-field
-scanner degradation?** A pre-registered, controlled comparison on BraTS 2020 with morphometric validation
-(ECTE408 research project).
+scanner degradation?** Low-field MRI scanners are cheaper, but their images are noisier and blurrier. We tested
+one idea for coping with that, on the BraTS 2020 brain scans, and fixed our hypotheses before training. I did
+this with two teammates for ECTE408, our research project at the University of Wollongong in Dubai.
 
 **Answer: no, and training on degraded scans is what works.** Training a U-Net on simulated low-field scans
 raised worst-condition Dice from 0.55 to 0.77 and removed spurious tumour. A dual-stream frequency-band network
@@ -95,7 +96,7 @@ tectonic docs/paper/main.tex         # or upload docs/paper/ and figures/ to Ove
 
 ## Team
 
-- **Joshua Koshy:** redesign and training (Steps A-C), MATLAB morphometrics, agreement analysis, 3D renderer,
+- **Me ([joshykoshy](https://github.com/joshykoshy)):** redesign and training (Steps A-C), MATLAB morphometrics, agreement analysis, 3D renderer,
   MATLAB physics port, paper.
 - **Muhammad Nazir Ahmed Mapkar:** test-set evaluation, statistics, literature review and references,
   interactive 3D viewer (`viz3d/`).
