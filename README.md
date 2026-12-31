@@ -1,4 +1,4 @@
-# ECTE408 Low-Field MRI Brain Tumor Segmentation Study
+# Argus — Low-Field MRI Brain Tumor Segmentation Study
 
 > **Title:** Does Frequency-Band Decomposition Improve Brain Tumor Segmentation Robustness Under Simulated Low-Field MRI Degradation?
 
@@ -25,7 +25,7 @@ python -m python.analysis.plots
 
 ## Project Structure
 ```
-ecte408/
+Argus/
 ├── configs/              # base.yaml with all hyperparameters
 ├── data/
 │   ├── cache/            # Preprocessed patient .npz files (369 patients)
